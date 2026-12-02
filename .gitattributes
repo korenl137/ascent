@@ -1,0 +1,4 @@
+# GitHub's language statistics count only what the skill ships: its scripts and documents.
+* -linguist-detectable
+skills/**/*.py linguist-detectable
+skills/**/*.md linguist-detectable
