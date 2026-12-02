@@ -151,6 +151,8 @@ Clarify an ambiguous observation period rather than requiring a date on every se
 ### Selecting what to record
 
 Keep confirmed findings, assumptions, proposals, and open questions distinguishable.
+Keep what a person said, including the reasons and the scope they gave, distinguishable from the agent's interpretation, proposals, and defaults.
+
 Checking operational state does not by itself warrant recording it.
 Do not routinely persist readily queryable facts, such as whether commits have been pushed, a working tree is clean, or a device is connected.
 Query their authoritative sources when needed.
