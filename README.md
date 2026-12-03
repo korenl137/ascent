@@ -11,7 +11,7 @@ A workspace may itself be a repository when its purpose calls for versioned reco
 ## Start
 
 Install [the Ascent skill](skills/ascent/SKILL.md) with your agent's skill installer, or place that directory in its supported skill location.
-The skill is self-contained and does not require AEM, a particular agent product, or a research workflow.
+The skill is self-contained and does not require a particular installation manager, agent product, or research workflow.
 
 Ask the agent to create an Ascent workspace for an objective, resume an existing workspace, or reconcile its project documents.
 The skill also applies to ordinary work started in a directory containing `.ascent.toml`, including work confined to one linked target.
@@ -47,7 +47,6 @@ The hook recognizes `.ascent.toml` in the event's current directory and validate
 It supports a symbolic workspace entry, skips independent targets and symbolic document links, and stores file hashes and a workspace counter outside the workspace.
 It never edits project documents itself.
 Read the hook guide for document scope, registration, native trust, and limitations before enabling it.
-An [AEM catalog fragment](examples/aem.toml) is provided as an optional integration; AEM is not part of the Ascent definition.
 
 ## Development
 
@@ -59,5 +58,5 @@ This repository was created with AI assistance; review the skill and hook before
 
 The scripts and their tests are licensed under the MIT License.
 The documentation, including the skill's instructions and reference documents, is licensed under CC BY 4.0.
-The repository configuration and the AEM catalog example are dedicated to the public domain under CC0 1.0.
+The repository configuration is dedicated to the public domain under CC0 1.0.
 [`REUSE.toml`](REUSE.toml) assigns each path its license and copyright holders, following the [REUSE](https://reuse.software/) specification, and the license texts are in [`LICENSES/`](LICENSES/).
