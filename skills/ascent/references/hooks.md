@@ -57,10 +57,11 @@ Paths that are no longer selected are omitted.
 
 The last dispatched request remains identifiable in state; dispatch does not prove the model performed refinement.
 No separate model is invoked, and the script never edits project documents.
-The continuation preserves the original task's scope and permissions and does not require a wrap-up or a separate refinement report.
+The continuation preserves the original task's scope and permissions and does not require a wrap-up or a separate refinement report; the one closing line described below is part of the final message, not a report.
 
 The request points to the skill's guidance on maintaining knowledge and continuity and first asks to reassess applicable guidance, since refinement is record work.
 It also asks the pass to find content that this guidance says not to record, such as readily queryable status, and replace or remove it.
+Because a host may show only a turn's last message, and the pass writes that message, the request asks the pass to end by restating in full the answer given before it, followed by one line on the refinement.
 
 ### Subagent runs
 

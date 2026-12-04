@@ -404,6 +404,7 @@ class HooksTest(unittest.TestCase):
                 self.assertIn('maintaining knowledge and continuity', output['reason'])
                 self.assertIn('reassess which instructions and skills apply', output['reason'])
                 self.assertIn('content that this guidance says not to record', output['reason'])
+                self.assertIn('restates, in full, the answer', output['reason'])
         state = self.state()
         self.assertEqual(state['count'], 0)
         self.assertEqual(state['pending'], [])
